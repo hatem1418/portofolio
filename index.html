@@ -91,33 +91,7 @@
 				<div class="col-md-offset-1 col-md-11">
 					<h2 class="title">My <strong>Work</strong></h2>
 				</div>
-				<div class="col-md-4 col-sm-4 ">
-					<div class="work-wrapper master">
-						<i class="fa fa-link"></i>
-						<h3 class="text-uppercase tm-work-h3">System Administration</h3>
-						<hr>
-						<p>Built and managed VMware virtual machines, configured Active Directory, and maintained
-							systems</p>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-4 master">
-					<div class="work-wrapper">
-						<i class="fa fa-flash"></i>
-						<h3 class="text-uppercase tm-work-h3">Web Development</h3>
-						<hr>
-						<p>Developed e-commerce sites using WordPress and Shopify, with HTML5, CSS3, JavaScript, and
-							MySQL</p>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-4 master">
-					<div class="work-wrapper">
-						<i class="fa fa-dashboard"></i>
-						<h3 class="text-uppercase tm-work-h3">QA & Project Management</h3>
-						<hr>
-						<p>Conducted QA testing using Jira and Agile/Scrum, mentored graduation projects in programming
-							and electronics</p>
-					</div>
-				</div>
+				<div id="work-cards"></div>
 			</div>
 		</div>
 	</section>
@@ -131,104 +105,7 @@
 					<div class="title">
 						<h2 class="tm-portfolio-title">My <strong>Portfolio</strong></h2>
 					</div>
-
-					<!-- START ISO SECTION -->
-					<div class="iso-section">
-						<ul class="filter-wrapper clearfix">
-							<li><a href="#" class="opc-main-bg selected" data-filter="*"
-									title="Show all projects">All</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".networking"
-									title="Network infrastructure and security projects">Networking</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".systemadmin"
-									title="System administration and virtualization projects">System Admin</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".webdev"
-									title="Web development and e-commerce projects">Web Development</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".research"
-									title="Research and academic projects">Research</a></li>
-						</ul>
-						<div class="iso-box-section">
-							<div class="iso-box-wrapper col4-iso-box">
-								<div class="iso-box networking systemadmin col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/Network-Operating-System-datascientest-1024x585.jpg" class="fluid-img"
-												alt="Network Operations" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Network Operations</h3>
-												<p>Monitored and maintained network infrastructure (routers, switches,
-													firewalls), ensuring 99.9% uptime with security best practices.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box systemadmin webdev col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/vm_lifecycle07_a.png" class="fluid-img" alt="VM Management"
-												loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">VM Management</h3>
-												<p>Built and managed VMware virtual machines, deploying software and
-													maintaining systems.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box webdev col-md-3 col-sm-3 col-xs-12">
-									<a href="https://matager-website.com" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/WordPress-Ecommerce-Website-OG.jpg" class="fluid-img" alt="E-Commerce Site"
-												loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Matager E-Commerce Site</h3>
-												<p>Developed full-featured WordPress e-commerce platform with multiple
-													payment methods.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box research networking col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/collective-education-.jpg" class="fluid-img"
-												alt="Research Coordination" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Research Coordination</h3>
-												<p>Collaborated on space-related research initiatives using remote
-													sensing applications at General Organization of Remote Sensing.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box systemadmin col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/original-606.jpg" class="fluid-img"
-												alt="IT Support Projects" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">IT Support Projects</h3>
-												<p>Provided enterprise IT support, troubleshooting hardware, software,
-													and network issues using AI tools for faster resolution.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box webdev research col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/transformacion-educacion.png" class="fluid-img"
-												alt="Graduation Projects" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Graduation Projects Mentoring</h3>
-												<p>Mentored projects like IoT Smart Home, Traffic Controller, and Online
-													Exam System using programming and electronics.</p>
-											</div>
-										</div>
-									</a>
-								</div>
-							</div>
-						</div>
-					</div>
+					<div id="portfolio-content"></div>
 				</div>
 			</div>
 		</div>
@@ -251,74 +128,7 @@
 						<i class="fa fa-download" style="margin-right: 8px;"></i> Download CV
 					</a>
 				</div>
-				<div class="col-md-6 col-sm-6">
-					<h2 class="title"><strong>Skills</strong></h2>
-					<p>Comprehensive skills from programming to networking, enhanced by AI tools for productivity.</p>
-					<h4 class="tm-progress-label">System Administration <small
-							class="progress-percent-small">85%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="85"
-							aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
-					</div>
-					<h4 class="tm-progress-label">AI Tools & Productivity <small
-							class="progress-percent-small">90%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="90"
-							aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Programming (Python, Java, C++) <small
-							class="progress-percent-small">85%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="85"
-							aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Web Development & E-Commerce <small
-							class="progress-percent-small">80%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80"
-							aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Systems & Networking <small class="progress-percent-small">85%</small>
-					</h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="85"
-							aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
-					</div>
-					<h4 class="tm-progress-label">QA & Project Management <small
-							class="progress-percent-small">80%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80"
-							aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Soft Skills (Communication, Decision-Making) <small
-							class="progress-percent-small">90%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="90"
-							aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-					</div>
-					<h4 class="tm-progress-label">SEO <small class="progress-percent-small">75%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="75"
-							aria-valuemin="0" aria-valuemax="100" style="width: 75%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Flutter <small class="progress-percent-small">50%</small></h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="50"
-							aria-valuemin="0" aria-valuemax="100" style="width: 50%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Network Security <small class="progress-percent-small">80%</small>
-					</h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80"
-							aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-					</div>
-					<h4 class="tm-progress-label">Cloud Technologies <small class="progress-percent-small">70%</small>
-					</h4>
-					<div class="progress tm-progress">
-						<div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="70"
-							aria-valuemin="0" aria-valuemax="100" style="width: 70%;"></div>
-					</div>
-				</div>
+				<div class="col-md-6 col-sm-6" id="skills-content"></div>
 			</div>
 		</div>
 	</section>
@@ -332,151 +142,7 @@
 					<div class="title">
 						<h2 class="tm-portfolio-title">My <strong>Certifications</strong></h2>
 					</div>
-
-					<!-- START ISO SECTION -->
-					<div class="iso-section">
-						<ul class="filter-wrapper clearfix">
-							<li><a href="#" class="opc-main-bg selected" data-filter="*"
-									title="Show all certifications">All</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".networking"
-									title="Networking and cybersecurity certifications">Networking</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".programming"
-									title="Programming and development certifications">Programming</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".ai"
-									title="AI and generative technologies certifications">AI</a></li>
-							<li><a href="#" class="opc-main-bg" data-filter=".projectmgmt"
-									title="Project management and IT support certifications">Project Management</a></li>
-						</ul>
-						<div class="iso-box-section">
-							<div class="iso-box-wrapper col4-iso-box">
-								<div class="iso-box networking projectmgmt col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/The Bits and Bytes of Computer Networking-1.jpg" class="fluid-img"
-												alt="The Bits and Bytes of Computer Networking" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">The Bits and Bytes of Computer
-													Networking</h3>
-												<p>Google | 2025</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box programming col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Node.js Backend Basics with Best Practices-1.jpg" class="fluid-img"
-												alt="Node.js Backend Basics with Best Practices" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Node.js Backend Basics with Best
-													Practices</h3>
-												<p>Deprecated Guided Projects | 2024</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box networking projectmgmt col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Introduction to Networking and Storage-1.jpg" class="fluid-img"
-												alt="Introduction to Networking and Storage" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Introduction to Networking and Storage
-												</h3>
-												<p>IBM | 2024</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box projectmgmt col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Introduction to Project Management-1.jpg" class="fluid-img"
-												alt="Introduction to Project Management" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Introduction to Project Management</h3>
-												<p>Coursera | 2024</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box ai col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Introduction to Generative AI-1.jpg" class="fluid-img"
-												alt="Introduction to Generative AI" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Introduction to Generative AI</h3>
-												<p>Google Cloud | 2023</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box programming col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Crash Course on Python-1.jpg" class="fluid-img"
-												alt="Crash Course on Python" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Crash Course on Python</h3>
-												<p>Google via Coursera | 2023</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box programming col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Introduction to Back-End Development-1.jpg" class="fluid-img"
-												alt="Introduction to Back-End Development" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Introduction to Back-End Development
-												</h3>
-												<p>Meta via Coursera | 2023</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box networking col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Cybersecurity and Its Ten Domains-1.jpg" class="fluid-img"
-												alt="Cybersecurity and its Ten Domains" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Cybersecurity and its Ten Domains</h3>
-												<p>University System of Georgia via Coursera | 2022</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box networking projectmgmt col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Cybersecurity Job Search and Interviews-1.jpg" class="fluid-img"
-												alt="Cybersecurity Job Search and Interviews" loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Cybersecurity Job Search and Interviews
-												</h3>
-												<p>University System of Georgia via Coursera | 2022</p>
-											</div>
-										</div>
-									</a>
-								</div>
-								<div class="iso-box networking col-md-3 col-sm-3 col-xs-12">
-									<a href="#" target="_blank">
-										<div class="portfolio-thumb">
-											<img src="images/cert/Network Security-1.jpg" class="fluid-img" alt="Network Security"
-												loading="lazy">
-											<div class="portfolio-overlay">
-												<h3 class="portfolio-item-title">Network Security</h3>
-												<p>(ISC)² via Coursera | 2022</p>
-											</div>
-										</div>
-									</a>
-								</div>
-							</div>
-						</div>
-					</div>
+					<div id="certifications-content"></div>
 				</div>
 			</div>
 		</div>
@@ -487,45 +153,7 @@
 	<section id="social" class="tm-social">
 		<div class="container">
 			<div class="row">
-				<div class="col-md-4 col-sm-4 wow rotateInUpLeft" data-wow-delay="0.3s">
-					<div class="media facebook">
-						<a href="https://www.facebook.com/profile.php?id=100081910684340">
-							<div class="media-object pull-left">
-								<i class="fa fa-facebook"></i>
-							</div>
-							<div class="media-body">
-								<h4 class="media-heading tm-social-title">Follow me on</h4>
-								<h3>Social Facebook</h3>
-							</div>
-						</a>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-4 wow rotateInUpLeft" data-wow-delay="0.6s">
-					<div class="media linkedin">
-						<a href="https://www.linkedin.com/in/raeef-alkhadour">
-							<div class="media-object pull-left">
-								<i class="fa fa-linkedin"></i>
-							</div>
-							<div class="media-body">
-								<h4 class="media-heading tm-social-title">Connect on</h4>
-								<h3>LinkedIn</h3>
-							</div>
-						</a>
-					</div>
-				</div>
-				<div class="col-md-4 col-sm-4 wow rotateInUpLeft" data-wow-delay="0.9s">
-					<div class="media whatsapp">
-						<a href="https://wa.me/+963945811991">
-							<div class="media-object pull-left">
-								<i class="fa fa-whatsapp"></i>
-							</div>
-							<div class="media-body">
-								<h4 class="media-heading tm-social-title">Message me on</h4>
-								<h3>WhatsApp</h3>
-							</div>
-						</a>
-					</div>
-				</div>
+				<div id="social-links"></div>
 			</div>
 		</div>
 	</section>
@@ -571,6 +199,8 @@
 	<script src="js/jquery.nav.js"></script>
 	<script src="js/isotope.js"></script>
 	<script src="js/imagesloaded.min.js"></script>
+	<script src="js/data.js"></script>
+	<script src="js/components.js"></script>
 	<script src="js/custom.js"></script>
 	<!-- Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
