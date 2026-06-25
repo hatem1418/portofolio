@@ -8,10 +8,12 @@
  * Date: 10-Sep-2013
  * Version: 1.0.1
  */
-if (!window["jQuery"])
-  alert(
-    "The jQuery library must be included before the smoothscroll.js file.  The plugin will not work propery."
+if (!window["jQuery"]) {
+  console.error(
+    "The jQuery library must be included before the smoothscroll.js file. The plugin will not work properly."
   );
+  throw new Error("jQuery is required for smoothscroll.js but was not found.");
+}
 
 /**
  * Copyright (c) 2007 Ariel Flesler - aflesler ○ gmail • com | https://github.com/flesler
